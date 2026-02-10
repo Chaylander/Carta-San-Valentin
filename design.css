@@ -1,0 +1,170 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center; /* horizontal */
+  align-items: center;     /* vertical */
+
+  background-image: url(background.png);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  opacity: 1;
+  transition: opacity 0.8s ease-in-out;
+  animation: fadeIn 1s ease;
+
+}
+
+.wrapper {
+  max-width: 900px;
+  width: 90%;
+  margin: auto;
+  text-align: center;
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+
+.container {
+  display: flex;
+  position: fixed;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  left: 27%;
+  top: 20%;
+  font-family: 'Patrick Hand', cursive;
+  font-size: 70px;
+  font-weight: 400;
+  color: rgba(230, 226, 218, 0.747);
+  line-height: 1.2;
+}
+
+#carta {
+  position: fixed;
+  width: 200px;
+  height: 150px;
+  left: 40%;
+  top: 60%;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.container2 {
+  display: flexbox;
+  position: fixed;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  left: 33%;
+  top: 40%;
+  font-family: 'Patrick Hand', cursive;
+  font-size: 50px;
+  font-weight: 400;
+  color: rgba(230, 226, 218, 0.747);
+  line-height: 1.2;
+}
+
+.spacer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  height: 150px;
+}
+
+.boton {
+    background-color: rgba(119, 77, 67, 0.95); /* beige suave */
+    color: #6b1f2b; /* rojo vino */
+    border: 2px solid #6b1f2b;
+    border-radius: 12px;
+    padding: 8px 18px;
+    font-family: 'Patrick Hand', cursive;
+    font-size: 22px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    transition: all 0.25s ease;
+}
+
+/* Hover */
+.boton:hover {
+    background-color: #6b1f2b;
+    color: #f5eee6;
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+}
+
+/* Click */
+.boton:active {
+    transform: scale(0.97);
+}
+
+#btnNo {
+  position: relative;
+  transition: transform 0.25s ease;
+}
+
+
+.fotoTextp {
+  display: flex;
+  position: fixed;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  left: 23%;
+  top: 65%;
+  font-family: 'Patrick Hand', cursive;
+  font-size: 70px;
+  font-weight: 400;
+  color: rgba(230, 226, 218, 0.747);
+}
+
+.galeria {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-top: -100px;
+}
+
+.foto {
+  background: #a37878;
+  padding: 12px;
+  border-radius: 16px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+  width: 320px;
+  transition: transform 0.3s ease;
+}
+
+.foto img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+}
+
+/* Efecto cartas inclinadas */
+.foto.izquierda {
+  transform: rotate(-6deg);
+}
+
+.foto.centro {
+  transform: scale(1.1);
+}
+
+.foto.derecha {
+  transform: rotate(6deg);
+}
+
+/* Hover bonito */
+.foto:hover {
+  transform: scale(1.15) rotate(0deg);
+  z-index: 5;
+}
